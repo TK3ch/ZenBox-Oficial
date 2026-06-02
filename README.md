@@ -150,7 +150,7 @@ Versão 7+ / VMware / GNOME Boxes.
 > Valores podem variar dependendo do hardware e atualizações do sistema.
 
 
-## ‼️OBSERVAÇÃO IMPORTANTE!!!!
+## ‼️ALERTA IMPORTANTE!!!!
 
 # POR PADRÃO A SENHA DO USUÁRIO (ZEN-USER) É 1234. 
 # É ESTRITAMENTE NECESSÁRIO A TROCA DA SENHA PELO USUÁRIO
@@ -164,9 +164,14 @@ Versão 7+ / VMware / GNOME Boxes.
 # --> EM SEGUIDA, APARECERÁ UMA JANELA PEDINDO PARA ALTERAR A SENHA DA CARTEIRA, INSIRA A SENHA NOVA E CONFIRME.
 
 
+## ➕ VIRTUAL MACHINE INCLIUSA
+# Caso você não tenha a Virtual Machine instalada na sua maquina, disponibilizamos no Drive oficial tanto o instalador do Oracle Virtual Machine quanto o driver de otimização oficial da Oracle.
+
 
 
 ## 💯 LINK DO DRIVE COM O ARQUIVO OVA OFICIAL DO ZENBOX:
+
+https://drive.google.com/drive/folders/1PNTs5KvjoOEp7fUss_GDS1LHZfjqy_9U?usp=drive_link
 
 
 
