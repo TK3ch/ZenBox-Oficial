@@ -2,8 +2,6 @@
 
 ZenBox — Sistema Linux minimalista, acadêmico e anti-procrastinação baseado em Debian Minimal, otimizado para estudos, produtividade.
 
-![ZenBox Banner](./assets/banner.png)
-
 ---
 
 # 📌 Sobre o Projeto
@@ -150,6 +148,8 @@ Versão 7+ / VMware / GNOME Boxes.
 > Valores podem variar dependendo do hardware e atualizações do sistema.
 
 
+---
+
 # ‼️ALERTA IMPORTANTE!!!!
 
 ## POR PADRÃO A SENHA DO USUÁRIO (ZEN-USER) É 1234. 
@@ -164,10 +164,13 @@ Versão 7+ / VMware / GNOME Boxes.
 ## --> EM SEGUIDA, APARECERÁ UMA JANELA PEDINDO PARA ALTERAR A SENHA DA CARTEIRA, INSIRA A SENHA NOVA E CONFIRME.
 
 
+---
+
 ## ➕ VIRTUAL MACHINE INCLIUSA
 # Caso você não tenha a Virtual Machine instalada na sua maquina, disponibilizamos no Drive oficial tanto o instalador do Oracle Virtual Machine quanto o driver de otimização oficial da Oracle.
 
 
+---
 
 ## 💯 LINK DO DRIVE COM O ARQUIVO OVA OFICIAL DO ZENBOX:
 
