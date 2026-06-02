@@ -167,14 +167,16 @@ Versão 7+ / VMware / GNOME Boxes.
 ---
 
 ## ➕ VIRTUAL MACHINE INCLIUSA
-# Caso você não tenha a Virtual Machine instalada na sua maquina, disponibilizamos no Drive oficial tanto o instalador do Oracle Virtual Machine quanto o driver de otimização oficial da Oracle.
+Caso você não tenha a Virtual Machine instalada na sua maquina, disponibilizamos no Drive oficial tanto o instalador do Oracle Virtual Machine quanto o driver de otimização oficial da Oracle. Acesse o link abaixo para assistir o tutorial de instalação caso você não saiba instalar o Oracle Virtualbox.
+
+➡️ https://youtu.be/-quXUy7VTu4?si=VmWIUFmPynZZjuJ_
 
 
 ---
 
 ## 💯 LINK DO DRIVE COM O ARQUIVO OVA OFICIAL DO ZENBOX:
 
-https://drive.google.com/drive/folders/1PNTs5KvjoOEp7fUss_GDS1LHZfjqy_9U?usp=drive_link
+➡️ https://drive.google.com/drive/folders/1PNTs5KvjoOEp7fUss_GDS1LHZfjqy_9U?usp=drive_link
 
 
 
