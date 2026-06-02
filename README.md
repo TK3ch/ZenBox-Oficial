@@ -182,7 +182,7 @@ Caso você não tenha a Virtual Machine instalada na sua maquina, disponibilizam
 
 ## 💯 LINK DO DRIVE COM O ARQUIVO OVA OFICIAL DO ZENBOX:
 
-➡️ https://drive.google.com/drive/folders/1PNTs5KvjoOEp7fUss_GDS1LHZfjqy_9U?usp=drive_link
+➡️ https://drive.google.com/drive/folders/1PNTs5KvjoOEp7fUss_GDS1LHZfjqy_9U?usp=sharing
 
 
 
