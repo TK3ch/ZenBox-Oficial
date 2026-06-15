@@ -9,7 +9,7 @@ ZenBox — Sistema Linux minimalista, acadêmico e anti-procrastinação baseado
 O **ZenBox** é uma distribuição Linux personalizada baseada em **Debian Minimal**, criada como projeto de TCC com foco em:
 
 - 📚 Educação
-- ⚡ Alto desempenho em Máquinas Virtuais
+- ⚡ Otimizado para uso em Máquinas Virtuais
 - 🧘 Ambiente sem distrações
 - 🌐 Navegador Acadêmico customizado nativo
 - 🏫 Uso escolar e acadêmico
@@ -24,7 +24,7 @@ Diferente de distribuições tradicionais, o ZenBox remove excessos e mantém ap
 O projeto surgiu da necessidade de resolver problemas comuns enfrentados diareamente por estudantes, com foco na anti-procrastinação
 
 O ZenBox busca entregar um ambiente:
-- leve,
+- simples
 - funcional,
 - intuitivo,
 - estável,
@@ -41,7 +41,10 @@ O sistema ZenBox é alicerçado em duas filosofias principais a filosofia Zen e 
 
 A ideia do nosso software já vir com apps pré-instalados vem da A filosofia Omakase (お任せ) traduz-se livremente como "eu confio em você" ou "deixo aos seus cuidados", sendo uma experiência gastronômica japonesa onde o cliente entrega ao chef a decisão do menu. Focada na confiança, sazonalidade (shiki) e ingredientes frescos, o chef cria pratos exclusivos no momento, servidos etapa por etapa no balcão, geralmente incluindo sushis e pratos autorais.
 
+
 # 🈯 Filosofia Zen
+
+A filosofia Zen (ou Zen-budismo) é uma tradição focada na experiência direta e na atenção plena. Ela busca o autoconhecimento e a compreensão da realidade através da prática e da intuição
 
 
 ## 🧘 Anti-Procrastinação
@@ -49,9 +52,6 @@ O sistema foi desenhado para reduzir distrações e incentivar foco.
 
 ## 🌐 Navegador Acadêmico Nativo
 Chromium customizado usando como motor de pesquisas o Google Acadêmico, uma versão estudantil do buscador do Google.
-
-## 🪶 Leveza
-O sistema prioriza baixo consumo de recursos sem comprometer usabilidade.
 
 ## 🏫 Educação
 O foco principal é utilização acadêmica.
@@ -63,11 +63,10 @@ O foco principal é utilização acadêmica.
 O ZenBox utiliza:
 
 - KDE Plasma otimizado
-- SDDM customizado
 - Interface simplificada
 - Layout limpo
 - Aplicativos organizados
-- Visual moderno com baixo consumo
+- Visual moderno e minimalista
 
 ---
 
@@ -75,11 +74,8 @@ O ZenBox utiliza:
 
 - Base Debian Minimal
 - Remoção de pacotes desnecessários
-- Serviços desativados
 - KDE otimizado
-- Boot mais rápido
-- Menor uso de RAM
-- Menor uso de disco
+- Apps pré-instalados
 
 
 # 📦 Aplicativos Inclusos
@@ -94,59 +90,6 @@ O ZenBox utiliza:
 | Dolphin | Gerenciador de arquivos |
 | Discover | Gerenciador de aplicativos |
 | LinuxToys | Utilitários do sistema |
-
----
-
-# 💻 Requisitos
-
-## ❗ Mínimos
-
-# CPU:
-Dual-Core · 1.8 GHz+ com VT-x ou AMD-V habilitado na BIOS.
-
-# RAM total no host:
-4 GB sendo 2 GB VM + 2 GB para o SO host.
-
-# Espaço livre no host:
-30 GB para o disco virtual + snapshots básicos com Hipervisor compatível.
-
-# VirtualBox:
-Versão 6.1+ / VMware Player.
-
-# Arquitetura:
-64 bits (x86_64).
-
-## ✅ Recomendado
-
-# CPU:
-Quad-Core · 2.0 GHz+ Intel Core i3/i5 7ª+ ou AMD Ryzen 3+.
-
-# RAM total no host
-8 GB ideal sendo 4 GB VM + 4 GB host.
-
-# Espaço livre no host:
-50 GB (SSD preferencial) para múltiplos snapshots + arquivos do usuário com Hipervisor compatível.
-
-# VirtualBox:
-Versão 7+ / VMware / GNOME Boxes.
-
-# Arquitetura:
-64 bits (x86_64).
-
-
----
-
-# 🧪 Desempenho Esperado
-
-| Recurso | Consumo aproximado |
-|---|---|
-| RAM em idle | ~1.3GB |
-| Armazenamento | Variável |
-| CPU em idle | Baixo |
-| Boot | Otimizado |
-
-> Valores podem variar dependendo do hardware e atualizações do sistema.
-
 
 ---
 
@@ -173,6 +116,7 @@ Versão 7+ / VMware / GNOME Boxes.
 ---
 
 # ➕ VIRTUAL MACHINE INCLUSA
+
 Caso você não tenha a Virtual Machine instalada na sua maquina, disponibilizamos no Drive oficial tanto o instalador do Oracle Virtualbox quanto o driver de otimização oficial da Oracle. Acesse o link abaixo para assistir o tutorial de instalação caso você não saiba instalar o Oracle Virtualbox.
 
 ➡️ https://youtu.be/-quXUy7VTu4?si=VmWIUFmPynZZjuJ_
